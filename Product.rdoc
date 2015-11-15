@@ -1,4 +1,17 @@
-Welcome to the Koodishop wiki!
+Product entity
+
+_id
+product_name
+product_description
+product_price
+product_deal_price
+product_image
+product_expiry_date
+product_category
+product_quantity
+
+
+
 
 
 
