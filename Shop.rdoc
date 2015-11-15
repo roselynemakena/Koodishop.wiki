@@ -1,16 +1,16 @@
-_id shop_name shop_logo shop_location
+((*_id shop_name shop_logo shop_location*))
 
 
-_id
+((*_id*))
 
 The id attribute is used to identify each shop. It is the unique integer  that used to recognise and reference each individual shop.
 
 
-shop_name
+((*shop_name*))
 The shop_name attribute is the name of the shop. For example, Max Mart is a shop_name
 
 
 
-shop_location
+((*shop_location*))
 The shop_location attribute is used to set the location of a shop. For example, East Legon is a shop location.
 
