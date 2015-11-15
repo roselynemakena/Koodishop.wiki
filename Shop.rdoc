@@ -1,1 +1,4 @@
-Shop - like Maxmart, Shoprite, Uchumi
+_id
+shop_name
+shop_logo
+shop_location
