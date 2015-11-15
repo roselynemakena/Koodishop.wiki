@@ -1,13 +1,13 @@
-_id koodishop_admin_name koodishop_admin_picture
+((*_id koodishop_admin_name koodishop_admin_picture*))
 
 
-_id
+((*_id*))
 The id attribute is used to identify each koodishop administrator. It is the unique integer that used to recognise and reference each koodishop.
 
 
-koodishop_admin_name
+((*koodishop_admin_name*))
 The koodishop__admin_name attribute is the name of the particular administrator. For example, Segun is a koodishop_admin_name
 
 
-koodishop_admin_picture
+((*koodishop_admin_picture*))
 The koodishop_admin_picture is the picture of the koodishop administrator. A picture that shows which administrator is using a particular name or id.
