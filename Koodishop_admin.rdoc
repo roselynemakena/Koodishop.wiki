@@ -1,1 +1,3 @@
-Koodishop admin
+_id
+koodishop_admin_name
+koodishop_admin_picture
