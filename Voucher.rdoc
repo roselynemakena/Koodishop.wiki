@@ -1,1 +1,5 @@
-Voucher/ Coupon
+_id
+voucher_owner
+voucher_expiry_date
+voucher_items
+
