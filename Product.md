@@ -1,7 +1,8 @@
 __id product_name product_description product_price product_deal_price product_image product_expiry_date product_category product_quantity_
 
 **_id**
-_id is the product attribute that identifies every individual product. It create a unique identification number for eachh item.
+_id is the product attribute that identifies every individual product. It create a unique identification number for each item.
+
 
 **product_name**
 product_name is the attribute that specifies the name of each product. For example, Digestive Cookies as a product_name
