@@ -1,4 +1,12 @@
 _id
+_id is the attribute that identified a car. It is unique identification for every cart that a shopper generates based on his/her shopping.
+
+
 cart_items
+cart_items is the attribute for the items that that a shopper has in a particular cart.
+
 cart_total_price
+cart_total_price is the attribute that specifies the total amount (monetary value) of every item that is contained in a shopper's cart.
+
 cart_item_count
+cart_total_price is the attribute that specifies the total unit number of every item that is contained in a shopper's cart.
