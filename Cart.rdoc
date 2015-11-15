@@ -1,1 +1,4 @@
-cart
+_id
+cart_items
+cart_total_price
+cart_item_count
