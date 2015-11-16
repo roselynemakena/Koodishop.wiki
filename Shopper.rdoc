@@ -1,5 +1,0 @@
-_id
-shopper_name
-shopper_email
-shopper_phone_number
-shopper_location
