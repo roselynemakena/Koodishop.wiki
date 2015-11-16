@@ -1,6 +1,0 @@
-_id
-shop_manager_picture
-shop_manager_name
-
-
-
