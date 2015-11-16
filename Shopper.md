@@ -2,7 +2,7 @@
 
 ### Description
 The ```Shopper``` model holds attributes describing the shopper entity.
-A shop manager is described by a 
+A shopper is described by a 
 * unique id: ```_id```
 * name: ```shopper_name```
 * email: ```shopper_email```
