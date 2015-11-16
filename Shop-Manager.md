@@ -1,3 +1,5 @@
+# Shop Manager
+
 ### Description
 The ```shop_manager``` model holds attributes describing the shop manager entity.
 A shop manager is described by a 
